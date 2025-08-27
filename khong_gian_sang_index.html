@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Không Gian Sáng - Thiết bị điện & Nội thất</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #111; color: white; display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; position: sticky; top: 0; z-index: 10; }
+    header img { height: 50px; }
+    nav a { color: white; margin-left: 15px; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+    nav a:hover { color: #facc15; }
+    .hero { background: linear-gradient(to right, #111, #333); color: white; text-align: center; padding: 80px 20px; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    .hero p { font-size: 1.2rem; }
+    section { padding: 40px 20px; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 20px; font-size: 2rem; color: #111; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #f9f9f9; border-radius: 10px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { max-width: 100%; border-radius: 10px; }
+    form { display: grid; gap: 15px; max-width: 500px; margin: auto; }
+    input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; width: 100%; }
+    button { background: #111; color: white; border: none; padding: 12px; border-radius: 5px; cursor: pointer; font-size: 1rem; transition: background 0.3s; }
+    button:hover { background: #facc15; color: black; }
+    footer { background: #111; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.jpg" alt="Logo Không Gian Sáng" />
+    <nav>
+      <a href="#gioithieu">Giới thiệu</a>
+      <a href="#sanpham">Sản phẩm</a>
+      <a href="#lienhe">Liên hệ</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Không Gian Sáng</h1>
+    <p>Chuyên cung cấp thiết bị điện, chiếu sáng & nội thất hiện đại</p>
+  </section>
+
+  <section id="gioithieu">
+    <h2>Giới thiệu</h2>
+    <p>Chúng tôi mang đến giải pháp chiếu sáng và nội thất hiện đại, sáng tạo và tiết kiệm năng lượng cho không gian sống của bạn.</p>
+  </section>
+
+  <section id="sanpham">
+    <h2>Sản phẩm</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Đèn+LED" alt="Đèn LED" />
+        <h3>Đèn LED</h3>
+        <p>Tiết kiệm điện, bền đẹp và hiện đại.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Nội+thất" alt="Nội thất" />
+        <h3>Nội thất</h3>
+        <p>Phong cách sáng tạo, tinh tế cho ngôi nhà.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Thiết+bị+điện" alt="Thiết bị điện" />
+        <h3>Thiết bị điện</h3>
+        <p>Đảm bảo an toàn và tiện nghi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lienhe">
+    <h2>Liên hệ</h2>
+    <form>
+      <input type="text" placeholder="Họ và tên" required />
+      <input type="email" placeholder="Email" required />
+      <textarea rows="5" placeholder="Nội dung" required></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Không Gian Sáng. All rights reserved.</p>
+  </footer>
+</body>
+</html>
